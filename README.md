@@ -2,11 +2,11 @@
 
 INTE 41043 · ITBSC-2023-WE-EA-028
 
-**Deployment**  Pending on Streamlit Community Cloud.
+**[Open the live Streamlit app](https://itbsc-2023-we-ea-028-2fim3likevmatdd4mgatty.streamlit.app/)**
 
 [Open the notebook in Colab](https://colab.research.google.com/github/ipramudith3-sketch/ITBSC-2023-WE-EA-028/blob/main/INTE41043_ITBSC-2023-WE-EA-028.ipynb)
 
-To deploy, select this repository on [Streamlit Community Cloud](https://share.streamlit.io/), choose the `main` branch, set the entry point to `app.py` and use Python 3.12. The app loads the fitted pipeline directly. The original CSV is only needed for retraining.
+The app runs on Streamlit Community Cloud from `app.py` on the `main` branch. The original CSV is only needed for retraining. Python 3.14 uses pandas 2.3.3, while the training environment used Python 3.12 and pandas 2.2.3. Both use scikit-learn 1.8.0.
 
 This teaching app estimates the probability of passing the final exam using ten inputs from a synthetic dataset. The predictions are intended for practice and do not determine actual grades.
 
@@ -39,3 +39,5 @@ To run locally with Python 3.12, install the packages with `python -m pip instal
 
 - Prompt (summarised) — Guide me step by step through the practical, from preparing the student data and training a classifier in Colab to building, deploying and checking the Streamlit app.
 - Assistance and checks — ChatGPT generated the notebook and app code and adapted them to the supplied CSV. The notebook checks the ten features, compares the dropdown categories with the dataset, and verifies that reloading the saved pipeline preserves predictions.
+- Follow-up prompt (summarised) — Deploy the project and check the remaining work.
+- Deployment checks — ChatGPT updated the pandas dependency for Python 3.14. Two synthetic examples returned Pass (92.50% probability of passing) and Fail (19.48% probability of passing) in both the live app and the notebook. These checks were separate from the exam cases T1–T3.
